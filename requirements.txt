@@ -1,0 +1,8 @@
+streamlit>=1.50
+numpy
+pandas>=2.2
+matplotlib
+seaborn
+scipy
+fpdf2
+yfinance
