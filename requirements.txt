@@ -6,3 +6,4 @@ seaborn
 scipy
 fpdf2
 yfinance
+ipython
